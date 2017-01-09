@@ -1,0 +1,1 @@
+Use [Homebrew](http://brew.sh/) to get linux-like functionality on OSX
