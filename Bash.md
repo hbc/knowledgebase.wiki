@@ -1,5 +1,4 @@
-How to remove all files except the ones you want:
-
+How to remove all files except the ones you want: 
 First, expand rm capabilities by:
 `shopt -s extglob`
 
