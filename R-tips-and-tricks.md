@@ -6,7 +6,10 @@ This is a link to a nice tutorial from Ista Zahn from IQSS using stringr and tid
 http://tutorials-live.iq.harvard.edu:8000/user/zwD2ioESyGbS/notebooks/workshops/R/RProgramming/Rprogramming.ipynb
 
 # Better clean default ggplot
-cowplot (https://cran.r-project.org/web/packages/cowplot/index.html)
+install cowplot (https://cran.r-project.org/web/packages/cowplot/index.html)
+```r
+library(cowplot)
+```
 
 # Nice looking log scales
 Example for x-axis
