@@ -4,3 +4,16 @@ Stop using write.csv, write.table and use the [rio](https://cran.r-project.org/w
 # Parsing in R using Tidyverse
 This is a link to a nice tutorial from Ista Zahn from IQSS using stringr and tidyverse for parsing files in R. It is from the Computefest 2017 workshop:
 http://tutorials-live.iq.harvard.edu:8000/user/zwD2ioESyGbS/notebooks/workshops/R/RProgramming/Rprogramming.ipynb
+
+# Better clean default ggplot
+cowplot (https://cran.r-project.org/web/packages/cowplot/index.html)
+
+# Nice looking log scales
+Example for x-axis
+```r
+library(scales)
+   p + scale_x_log10(
+         breaks = scales::trans_breaks("log10", function(x) 10^x),
+         labels = scales::trans_format("log10", scales::math_format(10^.x))) +
+       annotation_logticks(sides='b')
+```
