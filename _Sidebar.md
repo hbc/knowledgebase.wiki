@@ -1,4 +1,5 @@
 * [HOME](https://github.com/hbc/knowledgebase/wiki) 
 * [OSX](https://github.com/hbc/knowledgebase/wiki/OSX)
+* [General NGS](https://github.com/hbc/knowledgebase/wiki/GeneralNGS)
 * [R-tips-and-tricks](https://github.com/hbc/knowledgebase/wiki/R-tips-and-tricks)
 * [Bash](https://github.com/hbc/knowledgebase/wiki/Bash)
