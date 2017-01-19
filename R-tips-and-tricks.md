@@ -20,3 +20,15 @@ library(scales)
          labels = scales::trans_format("log10", scales::math_format(10^.x))) +
        annotation_logticks(sides='b')
 ```
+
+# Read a bunch of files into one dataframe
+```r
+library(purrr)
+library(readr)
+library(dplyr)
+read_files = function(files) {
+  data_frame(filename = files) %>%
+    mutate(contents = map(filename, ~ read_tsv(.))) %>%
+    unnest()
+}
+```
