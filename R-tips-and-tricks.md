@@ -32,4 +32,4 @@ read_files = function(files) {
     unnest()
 }
 ```
-# Link to count normalization materials
+# [Link to count normalization materials](https://github.com/hbc/knowledgebase/wiki/Count-normalization-methods)
