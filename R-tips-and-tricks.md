@@ -32,4 +32,5 @@ read_files = function(files) {
     unnest()
 }
 ```
-# [Link to information about count normalization methods](https://github.com/hbc/knowledgebase/wiki/Count-normalization-methods) - the images currently break, but will update when the course materials are in a more permanent state.
+# [Link to information about count normalization methods](https://github.com/hbc/knowledgebase/wiki/Count-normalization-methods) 
+The images currently break, but I will update when the course materials are in a more permanent state.
