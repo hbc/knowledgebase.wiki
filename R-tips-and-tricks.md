@@ -26,6 +26,7 @@ library(scales)
 library(purrr)
 library(readr)
 library(dplyr)
+library(tidyr)
 read_files = function(files) {
   data_frame(filename = files) %>%
     mutate(contents = map(filename, ~ read_tsv(.))) %>%
