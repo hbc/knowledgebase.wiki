@@ -33,5 +33,15 @@ read_files = function(files) {
     unnest()
 }
 ```
+
+# remove a layer from a ggplot2 object with ggedit
+```
+plotGeneSaturation(bcb, interestingGroups=NULL) +
+  ggrepel::geom_text_repel(aes(label=description, color=NULL)) 
+p %>%
+  ggedit::remove_geom('point', 1) +
+  geom_point(aes(color=NULL))
+```
+
 # [Link to information about count normalization methods](https://github.com/hbc/knowledgebase/wiki/Count-normalization-methods) 
 The images currently break, but I will update when the course materials are in a more permanent state.
