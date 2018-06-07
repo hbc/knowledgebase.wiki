@@ -29,7 +29,7 @@ Here you'll find explanation how to use it and how to install/update packages wh
 
 To set up the Docker container to run the single cell RNA-Seq analysis using bcbioSingleCell and Seurat with Lorena's Docker image. We need to perform a few steps. There are nice tutorials online to help understand the basics of Docker, including [Docker for beginners](https://docker-curriculum.com) and [Titus' materials](http://angus.readthedocs.io/en/2016/week3/CTB_docker.html).
 
-To set up Docker on a local computer, install the Docker application, then run the `docker pull` command using the `r3.5-bsc0.1.5` tag available from `lpantano/bcbiosinglecell`:
+To set up Docker on a local computer, install the Docker application, then run the `docker pull` command using the `r3.5-bsc0.1.5` tag available from `lpantano/bcbiosinglecell`(available tags can be found [here](https://hub.docker.com/r/lpantano/bcbiosinglecell/tags/)):
 
 ```bash
 docker pull lpantano/bcbiosinglecell:r3.5-bsc0.1.5
