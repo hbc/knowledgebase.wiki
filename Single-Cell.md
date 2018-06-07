@@ -21,7 +21,7 @@ Then just type `R` or use `Rscript`.
 
 ## Docker container with bcbioSingleCell
 
-There is a docker container with last version of R and Seurat installed and kind of updated bcbioSingleCell package.
+There is a docker container with the last version of R and Seurat installed and kind of updated bcbioSingleCell package.
 
 To set up the Docker container to run the single-cell RNA-Seq analysis using bcbioSingleCell and Seurat, we need to perform a few steps. 
 
